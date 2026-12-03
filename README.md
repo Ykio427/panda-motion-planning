@@ -497,3 +497,7 @@ All current execution is simulation-only. Real-robot deployment requires the ven
 - [ROS 2 Control](https://github.com/ros-controls/ros2_control)
 - [MuJoCo](https://github.com/google-deepmind/mujoco)
 - [MoveIt 2](https://github.com/moveit/moveit2)
+
+## Depth replanning repeat tests
+
+[Job 178 results](docs/planning-batch-178.md) cover 10 paired IK replays and five online depth handoffs.
